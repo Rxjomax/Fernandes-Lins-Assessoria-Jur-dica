@@ -1,0 +1,22 @@
+{
+  "name": "Fernandes & Lins Assessoria Jurídica",
+  "short_name": "Fernandes & Lins",
+  "description": "Advocacia Cível, Criminal, Trabalhista e Previdenciária desde 2019 em Recife (PE) e online em todo o Brasil.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B192C",
+  "theme_color": "#0B192C",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
