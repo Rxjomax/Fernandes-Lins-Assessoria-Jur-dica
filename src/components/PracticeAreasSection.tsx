@@ -42,7 +42,7 @@ export function PracticeAreasSection() {
                 Áreas de Atuação
               </p>
               <h2 className="mt-3 font-serif text-[28px] leading-[1.18] font-medium text-[#1E293B] text-balance sm:text-[38px]">
-                Atuação técnica dedicada às principais demandas patrimoniais, familiares e empresariais.
+                Atuação técnica dedicada às principais áreas do direito.
               </h2>
             </div>
             <p className="max-w-[44ch] text-[16px] leading-[1.65] text-[#475569]">
